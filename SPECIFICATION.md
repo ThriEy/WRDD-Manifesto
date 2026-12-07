@@ -2,7 +2,7 @@
 
 **Document ID:** `WRDD-STD-101`  
 **Version:** `1.0.0-final-final-v2`  
-**Category:** Standards Track (Allegedly)  
+**Category:** Standards Track  
 **Maintainer:** WRDD Working Group on Unverified Systems
 
 ---
@@ -127,3 +127,21 @@ An implementation is declared **Non-Conformant** if the developer is observed pe
 - Asking *"why does this work?"* after the program succeeds.
 - Using `git bisect` instead of opening `111.zip`.
 - Writing a `README` that accurately reflects the current directory structure.
+
+---
+
+## 8. Known Self-Violation & The Bootstrap Paradox
+
+The WRDD Working Group formally discloses that the `WRDD-Manifesto` repository itself is in **Severity-0 Non-Conformance** with `WRDD-STD-101`:
+
+| Requirement (`WRDD-STD-101`) | Observed Repository Violation |
+|---|---|
+| ZIP archives over version control | Hosted in a structured Git repository with meaningful commit messages |
+| Single-file `New Text Document.txt` docs | Split across six cross-referenced Markdown files (`README`, `MANIFESTO`, `SPECIFICATION`, etc.) |
+| Zero upfront specification | Normatively defines a lifecycle state machine and conformance levels |
+| Security by Optimism | Publishes a dedicated `SECURITY.md` policy and threat model |
+| Zero governance overhead | Enforces `CONTRIBUTING.md` issue templates and review criteria |
+
+This condition is classified as the **WRDD Bootstrap Paradox**: much like compiling the first C compiler in assembly, dismantling legacy software engineering requires temporarily wielding legacy software engineering artifacts so that practitioners can locate, star, and copy-paste the standard.
+
+Accordingly, `WRDD-Manifesto` is granted a permanent **Bootstrap Exemption**. Only [`reference-implementation/`](./reference-implementation/) is certified as a sovereign, standards-compliant WRDD enclave.

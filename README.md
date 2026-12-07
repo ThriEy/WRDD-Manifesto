@@ -11,11 +11,9 @@
 [![convergence: unproven](https://img.shields.io/badge/convergence-unproven-lightgrey?style=flat-square)](./SPECIFICATION.md)
 [![Jensen sponsorship: pending](https://img.shields.io/badge/Jensen%20sponsorship-pending-76B900?style=flat-square)](./MANIFESTO.md)
 [![production ready: allegedly](https://img.shields.io/badge/production%20ready-allegedly-blue?style=flat-square)](./README.md#definition-of-done)
+[![WRDD compliance: non-conformant (uses git)](https://img.shields.io/badge/WRDD%20compliance-non--conformant%20(uses%20git)-red?style=flat-square)](./SPECIFICATION.md#8-known-self-violation--the-bootstrap-paradox)
 
 WRDD is a next-generation, AI-native software development methodology that eliminates the unnecessary overhead of programming, engineering, and understanding software.
-
-> **Repository Description:** A revolutionary software development paradigm that replaces engineering with wishes and debugging with rants.  
-> **Topics:** `wrdd` `satire` `vibe-coding` `anti-patterns` `software-engineering` `ai-native`
 
 ---
 
@@ -99,10 +97,6 @@ Development enters a graceful suspension state.
 **Is WRDD production-ready?**
 
 It works on my machine.
-
-## Disclaimer
-
-WRDD is satire. It criticizes the abandonment of engineering fundamentals, not the use of AI-assisted development.
 
 ---
 

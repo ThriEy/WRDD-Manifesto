@@ -67,7 +67,7 @@ Prior to WRDD, engineers engaged in practices now classified as **Ceremonial Fri
 - **Modularization:** Separating concerns across multiple files, thereby complicating `Ctrl+A` → `Ctrl+C` → `Ctrl+V` deployment workflows.
 - **Deterministic builds:** Attempting to make code run identically on Tuesday as it did on Monday, rather than celebrating emergent runtime nondeterminism.
 
-WRDD formally deprecates these practices while preserving complete plausible deniability under the [Disclaimer](./README.md#disclaimer).
+WRDD formally deprecates these practices across all greenfield, brownfield, and Desktop-hosted workloads.
 
 ---
 

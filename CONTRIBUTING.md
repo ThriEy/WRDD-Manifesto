@@ -25,7 +25,7 @@ To remain compliant with `WRDD-STD-101`, contributors SHOULD follow this streaml
 A Pull Request will be merged if it satisfies ALL of the following checks:
 
 - [ ] The Markdown file renders in a browser without immediately crashing the tab.
-- [ ] The tone remains deadpan and indistinguishable from an actual ISO/IEEE technical standard.
+- [ ] The tone remains authoritative and indistinguishable from an ISO/IEEE technical standard.
 - [ ] Zero unit tests were added.
 - [ ] The contributor did not attempt to introduce `git` best practices, linters, or CI/CD pipelines that actually fail on errors.
 
@@ -41,8 +41,8 @@ Maintainers follow the **Zero-Comprehension Review Standard**:
 
 We accept two official Issue categories:
 
-- **`[WISH]`**: Request a new satirical standard, metric, or reference anti-pattern. Provide as few details as possible so maintainers must guess your intent.
-- **`[RANT]`**: Report that something in the manifesto feels slightly too responsible or dangerously close to real engineering.
+- **`[WISH]`**: Request a new standard clause, metric, or reference artifact. Provide as few details as possible so maintainers must guess your intent.
+- **`[RANT]`**: Report that a section of the specification feels dangerously structured or suspiciously close to legacy engineering.
 
 ---
 
@@ -51,7 +51,7 @@ We accept two official Issue categories:
 WRDD distinguishes sharply between **system-directed ranting** and **human-directed hostility**:
 
 - **Encouraged:** Ranting at compilers, Python tracebacks, CSS flexbox, rate limits, and autoregressive models (`"WHY DID YOU IMPORT PANDAS FOR A HELLO WORLD?!"`).
-- **Prohibited:** Harassment, personal attacks, or unironically lecturing contributors about clean architecture, SOLID principles, or test coverage.
+- **Prohibited:** Harassment, personal attacks, or lecturing contributors about clean architecture, SOLID principles, or test coverage.
 
 ---
 
