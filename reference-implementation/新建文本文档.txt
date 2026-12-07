@@ -1,0 +1,26 @@
+=== 新建文本文档.txt (Official WRDD Documentation Artifact) ===
+
+[Wish #1]
+帮我写一个AI自动股票预测兼记账兼聊天机器人网站，界面要高级一点，像苹果官网那种，一个文件搞定，不要让我配环境。
+
+[Hardcoded Config - DO NOT SHARE]
+API_KEY = "sk-demo-not-a-real-key-please-do-not-audit-me"
+ADMIN_PASS = "123456"
+
+[Runtime Log - Copied from CMD]
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Desktop\新建文件夹\app.py", line 42, in <module>
+    from magic_ai_utils import auto_profit
+ModuleNotFoundError: No module named 'magic_ai_utils'
+
+[Rant #1]
+报错了！！ModuleNotFoundError: No module named 'magic_ai_utils'
+为什么你每次都引用根本不存在的库？？？不要用省略号，把完整能直接运行的代码发给我！！
+
+[Rant #2]
+刚改完又打不开了，按钮点了没反应，你是不是把之前的代码删了？？
+不要改我原来的功能，只修这个按钮，不行我就换新建文件夹(2)了。
+
+[Recovery Note]
+111.zip -> 昨天晚上好像能跑的版本
+aaaa.zip -> 刚才准备大改前随手压缩的，别删
